@@ -1,5 +1,14 @@
 [[_Internal]]
 
+* angular material - new design for backbone
+* examples? wealth+history+timesheet+
+* how to - 4 missions: html, ui (new project), api (update), db (delete)
+* freelancer! (backlog - reqirements - user stories)
+* entity level attributes!
+* functions
+
+***
+
 angular 5.0? material? cli?  
 https://material.angular.io/guide/getting-started  
 https://cli.angular.io/  
