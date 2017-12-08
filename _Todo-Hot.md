@@ -1,5 +1,7 @@
 [[_Internal]]
 
+* ng serve --aot - authguard is not defined?
+
 * angular material - new design for backbone
 * examples? wealth+history+timesheet+
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
