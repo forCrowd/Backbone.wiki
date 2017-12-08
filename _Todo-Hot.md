@@ -1,18 +1,47 @@
 [[_Internal]]
 
-* kill publish branch + update step by step + git commands - git pull upstream master?
-* how economy w.. - forcrowd.org
+angular 5.0? material? cli?  
+https://material.angular.io/guide/getting-started  
+https://cli.angular.io/  
+https://angular-update-guide.firebaseapp.com/
+
+other examples?
+
+main page? edit / update / viewer?
+
+@forcrowd + emails + gitter + etc.
+exception.backbone@forcrowd.org
+contact.backbone@forcrowd.org
+
+social logins
 
 +++
 
-v0820updates didn't work? wad da..?
+backbone
+project (database)
+	element
+		elementfield
+		elementitem
+			elementcell
+			
+diff
+resourcepool - initialvalue
 
 +++
 
-Stat.json
-.gz files
+51-122-183-1
+
+true | false
+
+showcase - choose a color - choose a number - create a logo (picture?) - approved?
 
 +++
+
+forbenefit, forprofit organizations in all-in-one
+
+first element is always the main element!
+
+How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
 
 replace eventemitter with subject!
 http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
@@ -63,8 +92,6 @@ COMPUTED FIELDS
 * admin+sample - live db haspassword update - why?
 
 +++
-
-localStorage - ("guestUserName") - doesnt get deleted at the right time?
 
 account controller rowversion checks?!
 
@@ -162,14 +189,4 @@ let them create a new cmrp, through client, webapi, sql-server?
 
 * [disabled]="addPasswordForm.form.invalid - resourcepoolmanager + create doesnt have this?
 
-* UseFixedValue doesn't work at all! fix it! also check resourcePool.UseFixedResourcePoolRate case!
-
-* Number of sales fix - item.numberOfSales / element.numberOfSales - Total Cost Index
-
-* Low sales vs high sale case - is this correct?
-
-Org1 price 100 sales 5  
-Org2 price 150 sales 100  
-Org3 price 200 sales 100  
-Org4 price 300 sales 5  
-still Org1 gets the most?  
+* Check UseFixedValue usage
