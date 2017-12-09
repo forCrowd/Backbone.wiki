@@ -2,6 +2,8 @@
 
 * ng serve --aot - authguard is not defined?
 
+* animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/
+
 * angular material - new design for backbone
 * examples? wealth+history+timesheet+
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
