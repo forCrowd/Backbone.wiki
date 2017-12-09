@@ -1,6 +1,8 @@
 [[_Internal]]
 
 * material design: https://material.io/guidelines/motion/material-motion.html#  
+* theming: https://material.angular.io/guide/theming  
+* https://material.io/  
 
 * ng serve --aot - authguard is not defined?  
 
