@@ -1,5 +1,8 @@
 [[_Internal]]
 
+import { Observable } from 'rxjs/Observable';  
+import { map, filter } from 'rxjs/operators';
+
 * material design: https://material.io/guidelines/motion/material-motion.html#  
 * theming: https://material.angular.io/guide/theming  
 * https://material.io/  
