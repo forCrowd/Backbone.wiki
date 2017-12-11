@@ -14,6 +14,8 @@ import { map, filter } from 'rxjs/operators';
 * ng serve --aot - authguard is not defined?  
   
 * animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/  
+
+* mat des ex - https://codepen.io/kyleledbetter/pen/gbQOaV
   
 * angular material - new design for backbone
 * examples? wealth+history+timesheet+
