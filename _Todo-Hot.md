@@ -2,8 +2,6 @@
 
 * shared module - forms, material, moment etc.
 
-* stop the helloTimer()
-
 * matformfield couldn't be imported? continue with "search" + inputs!
 
 import { Observable } from 'rxjs/Observable';  
