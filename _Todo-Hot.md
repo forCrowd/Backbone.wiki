@@ -1,9 +1,11 @@
 [[_Internal]]
 
+* continue with search - nothing to display!  
+https://material.angular.io/components/table/examples
+
 * shared module - forms, material, moment etc.
 
-* matformfield couldn't be imported? continue with "search" + inputs!
-
+* ha?
 import { Observable } from 'rxjs/Observable';  
 import { map, filter } from 'rxjs/operators';
 
