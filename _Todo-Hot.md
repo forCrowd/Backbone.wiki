@@ -1,8 +1,5 @@
 [[_Internal]]
 
-* continue with search - nothing to display!  
-https://material.angular.io/components/table/examples
-
 * shared module - forms, material, moment etc.
 
 * ha?
