@@ -1,5 +1,14 @@
 [[_Internal]]
 
+
+* Note: @angular/animations uses the WebAnimation API that isn't supported by all browsers yet. If you want to support Material component animations in these browsers, you'll have to include a polyfill.
+
+* datasource.data - items don't get deleted?
+
+* input validations with breeze?
+
++++
+
 * shared module - forms, material, moment etc.
 
 * material design: https://material.io/guidelines/motion/material-motion.html#  
