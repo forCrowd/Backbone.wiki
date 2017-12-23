@@ -10,8 +10,6 @@ import { map, filter } from 'rxjs/operators';
 * theming: https://material.angular.io/guide/theming  
 * https://material.io/  
   
-* ng serve --aot - authguard is not defined?  
-  
 * animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 
 * mat des ex - https://codepen.io/kyleledbetter/pen/gbQOaV
