@@ -2,10 +2,6 @@
 
 * shared module - forms, material, moment etc.
 
-* ha?
-import { Observable } from 'rxjs/Observable';  
-import { map, filter } from 'rxjs/operators';
-
 * material design: https://material.io/guidelines/motion/material-motion.html#  
 * theming: https://material.angular.io/guide/theming  
 * https://material.io/  
@@ -23,12 +19,9 @@ import { map, filter } from 'rxjs/operators';
 
 ***
 
-angular 5.0? material? cli?  
 https://material.angular.io/guide/getting-started  
 https://cli.angular.io/  
 https://angular-update-guide.firebaseapp.com/
-
-other examples?
 
 main page? edit / update / viewer?
 
