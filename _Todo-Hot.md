@@ -17,7 +17,7 @@ import { map, filter } from 'rxjs/operators';
 * mat des ex - https://codepen.io/kyleledbetter/pen/gbQOaV
   
 * angular material - new design for backbone
-* examples? wealth+history+timesheet+
+* examples? wealth+history+timesheet+Bestof forcrowd top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
