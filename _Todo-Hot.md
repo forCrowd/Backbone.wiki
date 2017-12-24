@@ -55,8 +55,6 @@ showcase - choose a color - choose a number - create a logo (picture?) - approve
 
 forbenefit, forprofit organizations in all-in-one
 
-first element is always the main element!
-
 How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
 
 replace eventemitter with subject!
