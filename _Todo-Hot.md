@@ -2,8 +2,6 @@
 
 * input validations with breeze?
 
-* shared module - forms, material, moment etc.
-
 * material design: https://material.io/guidelines/motion/material-motion.html#  
 * theming: https://material.angular.io/guide/theming  
 * https://material.io/  
