@@ -1,10 +1,6 @@
 [[_Internal]]
 
-* datasource.data - items don't get deleted?
-
 * input validations with breeze?
-
-+++
 
 * shared module - forms, material, moment etc.
 
