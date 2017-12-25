@@ -22,8 +22,6 @@
 
 ***
 
-https://angular-update-guide.firebaseapp.com/
-
 main page? edit / update / viewer?
 
 @forcrowd + emails + gitter + etc.
