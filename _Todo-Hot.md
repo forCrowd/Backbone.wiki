@@ -57,9 +57,6 @@ forbenefit, forprofit organizations in all-in-one
 
 How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
 
-replace eventemitter with subject!
-http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
-
 +++
 
 dont allow - indexenabled change + data type change!  
