@@ -1,17 +1,20 @@
 [[_Internal]]
 
+* login error message?
+* trackbyid
 * input validations with breeze?
 
++++
+
+* angular material - cdk: https://material.angular.io/cdk/categories/component-composition
+
 * material design: https://material.io/guidelines/motion/material-motion.html#  
-* theming: https://material.angular.io/guide/theming  
-* https://material.io/  
   
 * animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 
-* mat des ex - https://codepen.io/kyleledbetter/pen/gbQOaV
+* material design example - https://codepen.io/kyleledbetter/pen/gbQOaV
   
-* angular material - new design for backbone
-* examples? wealth+history+timesheet+Bestof forcrowd top30coins
+* examples? wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
@@ -19,8 +22,6 @@
 
 ***
 
-https://material.angular.io/guide/getting-started  
-https://cli.angular.io/  
 https://angular-update-guide.firebaseapp.com/
 
 main page? edit / update / viewer?
@@ -29,7 +30,7 @@ main page? edit / update / viewer?
 exception.backbone@forcrowd.org
 contact.backbone@forcrowd.org
 
-social logins
+social logins - facebook, google
 
 +++
 
