@@ -167,8 +167,8 @@ swagger - THIS IS GOOD AND EASY TO INSTALL BUT DOESNT COVER WITH ODATA V3?
 
 resourcepoolapicontroller - resourcepoolmanager dispose?
 
---------------------------------------------
 ---
+
 COMMUNITY
 
 * https://github.com/forCrowd/WealthEconomy/community
