@@ -143,8 +143,6 @@ https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-
 also probably these singleusetoken fields needs to be cleaned? - LIVE
 select SingleUseToken, * from [user] order by CreatedOn desc
 
-query cache!
-
 breezejs - 404 return status 0? - also error object?`
 
 user resource pool rate -> resource pool total -> resource pool others'? and others
@@ -153,10 +151,7 @@ create sample cmrps through front-end?
 
 breezejs is using overwrites changes - try to introduce something like "merge unchanged properties"!
 
-exceptions - parse sourcemap doesn't work again?
-
-UI - if the action is about navigating to a new page, then it should be a "link", otherwise "button"
-right now everything is a button????? hangi dallama yapti lan bunu bole?!?!?!?
+exceptions - parse sourcemap doesn't work again? update: probably it works.. test it on live!
 
 two resourcepoolcontroller?
 
@@ -193,8 +188,6 @@ https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-wi
 
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
-
-* filters for manager screen!
 
 * [disabled]="addPasswordForm.form.invalid - resourcepoolmanager + create doesnt have this?
 
