@@ -24,7 +24,6 @@ LIVE
 * input validations with breeze?
 * Don't allow field RatingEnabled + DataType change!  
 * Account controller RowVersion field check
-* Check detached state - delete first and then add it again, see whether it has correct values?
 * improve singleusetoken - try to login immediately but then what and how to return (external login)
 https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-web-api
   * These records need to be cleaned? - LIVE select SingleUseToken, * from [user] order by CreatedOn desc
