@@ -4,11 +4,6 @@
 
 * BL / DAL
   * One child element can't have multiple parents
-  * resourcepool - resourcepoolratetotal, count, ratingcount never null
-elementfiel - indexratingtotal, count never null
-elementcell - numericvaluecount never null - ONLY numericvaluetotal CAN BE NULL? which can be changed to NOT NULL!
-elementfield - indexcalculationtype + indexsortype should have null value?
-  * Complete security.permissions on business objects
   * Implement soft delete
-  * How about disabling proxy classes? what will be the difference exactly?
+  * Entity Framework - Disable proxy classes, performance improvement?
   * Study and use IDisposable
