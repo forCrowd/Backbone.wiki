@@ -15,6 +15,8 @@
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
 * functions
+* asp.net core
+* unit tests - both client + server
 
 ***
 
