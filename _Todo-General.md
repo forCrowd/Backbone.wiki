@@ -8,6 +8,7 @@
 * ? - https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
 * Changelog - http://keepachangelog.com/en/1.0.0/
 
+***
 
 * examples? showcase (number,color,approved)?, wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
