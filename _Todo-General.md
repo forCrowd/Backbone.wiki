@@ -4,6 +4,10 @@
 * material design: https://material.io/guidelines/motion/material-motion.html#  
 * animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 * material design example - https://codepen.io/kyleledbetter/pen/gbQOaV
+* Github community - https://github.com/forCrowd/Backbone/community
+* ? - https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
+* Changelog - http://keepachangelog.com/en/1.0.0/
+
 
 * examples? showcase (number,color,approved)?, wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
@@ -21,14 +25,13 @@ LIVE
 
 ***
 
-* input validations with breeze?
+* Input validations with breeze?
 * Don't allow field RatingEnabled + DataType change!  
 * Account controller RowVersion field check
 * improve singleusetoken - try to login immediately but then what and how to return (external login)
 https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-web-api
   * These records need to be cleaned? - LIVE select SingleUseToken, * from [user] order by CreatedOn desc
-* breezejs - 404 return status 0? - also error object?
-* secured user (dto?) - instead of resetvalues() method!
+* Secured user (dto?) - instead of resetvalues() method!
 * Microsoft login is gone for know, follow this issue:
 https://github.com/aspnet/AspNetKatana/issues/48
 * And this can be updated?
@@ -40,11 +43,11 @@ https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-wi
 
 ***
 
-COMMUNITY
+BreezeJS Improvement
 
-* https://github.com/forCrowd/Backbone/community
-* https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
-* http://keepachangelog.com/en/1.0.0/
+* 404 case?
+* Error is not an object?
+* Libraries folder changes?
 
 ***
 
