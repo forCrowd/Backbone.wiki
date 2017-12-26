@@ -31,14 +31,8 @@ LIVE
 * Input validations with breeze?
 * Don't allow field RatingEnabled + DataType change!  
 * Account controller RowVersion field check
-* improve singleusetoken - try to login immediately but then what and how to return (external login)
-https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-web-api
-  * These records need to be cleaned? - LIVE select SingleUseToken, * from [user] order by CreatedOn desc
-* Secured user (dto?) - instead of resetvalues() method!
-* Microsoft login is gone for know, follow this issue:
-https://github.com/aspnet/AspNetKatana/issues/48
-* And this can be updated?
-https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-with-microsoft-account-in-asp-net-identity
+* Merge Register & GetToken flows? And remove SingleUseToken?
+* Create DTOs for WebApi, for fine-grained control?
 * One child element can't have multiple parents
 * Implement soft delete
 * Entity Framework - Disable proxy classes, performance improvement?
