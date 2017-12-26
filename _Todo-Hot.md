@@ -28,7 +28,6 @@ LIVE
 https://stackoverflow.com/questions/31081190/granting-access-token-manually-mvc-web-api
   * These records need to be cleaned? - LIVE select SingleUseToken, * from [user] order by CreatedOn desc
 * breezejs - 404 return status 0? - also error object?
-* resourcepoolapicontroller - resourcepoolmanager dispose?
 * secured user (dto?) - instead of resetvalues() method!
 * Microsoft login is gone for know, follow this issue:
 https://github.com/aspnet/AspNetKatana/issues/48
