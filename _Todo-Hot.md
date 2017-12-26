@@ -1,19 +1,15 @@
 [[_Internal]]
 
-* login error message?
 * input validations with breeze?
 
 +++
 
 * angular material - cdk: https://material.angular.io/cdk/categories/component-composition
-
 * material design: https://material.io/guidelines/motion/material-motion.html#  
-  
 * animations example - http://slides.yearofmoo.com/ng4-animations-preview/demo/  
-
 * material design example - https://codepen.io/kyleledbetter/pen/gbQOaV
-  
-* examples? wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
+
+* examples? showcase (number,color,approved)?, wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
@@ -21,44 +17,20 @@
 
 ***
 
-main page? edit / update / viewer?
-
-@forcrowd + emails + gitter + etc.
-exception.backbone@forcrowd.org
-contact.backbone@forcrowd.org
-
-social logins - facebook, google
+LIVE  
+* @forcrowd + emails + gitter + etc.
+* exception.backbone@forcrowd.org
+* contact.backbone@forcrowd.org
+* social logins - facebook, google
 
 +++
 
-backbone
-project (database)
-	element
-		elementfield
-		elementitem
-			elementcell
-			
-diff
-resourcepool - initialvalue
+* forbenefit, forprofit organizations in all-in-one
 
-+++
+* How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
 
-51-122-183-1
-
-true | false
-
-showcase - choose a color - choose a number - create a logo (picture?) - approved?
-
-+++
-
-forbenefit, forprofit organizations in all-in-one
-
-How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
-
-+++
-
-dont allow - indexenabled change + data type change!  
-check these: dataTypeChanged$ indexEnabledChanged$
+* Don't allow - RatingEnabled + Data type change!  
+  * Check these: dataTypeChanged$ indexEnabledChanged$
 
 +++
 
@@ -88,8 +60,6 @@ index enabled = false -> no income!
 +++
 
 * check detached state - delete first and then add it again, see whether it has correct values?
-	
-* confirm email.component.ts - if (typeof token === "undefined") { section async check!
 
 +++
 
@@ -102,18 +72,7 @@ COMPUTED FIELDS
 
 +++
 
-account controller rowversion checks?!
-
----
-
-live records? userlementfieldset + userelementcellset
-public IEnumerable<Element> ElementSetLive
-{
-	get
-	{
-		return ElementSet.Where(item => !item.DeletedOn.HasValue);
-	}
-}
+* Account controller RowVersion field check
 
 +++
 
@@ -130,10 +89,6 @@ all should be done through owin.get<set> set?
 //    });
 
 +++
-
-https://marketplace.visualstudio.com/items?itemName=adentum.QuickApp-ASPNETCoreAngularXProjectTemplate
-
-https://github.com/ossfriendly/open-source-sponsors
 
 account controller - instead of returning updatedUser - let the client request new user? - is this possible?
 
@@ -172,11 +127,7 @@ COMMUNITY
 
 * secured user (dto?) - instead of resetvalues() method!
 
-* guest account info box!
-
 * ng build outDir structure - with npm build -> gulp "build" -> ng build + move + edit
-
-* update "restrictUserNames" if there is any
 
 * Microsoft login is gone for know, follow this issue:
 https://github.com/aspnet/AspNetKatana/issues/48
@@ -189,6 +140,3 @@ https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-wi
 * contributors page - mission2 - Reviewed on + sync.
 let them create a new cmrp, through client, webapi, sql-server?
 
-* [disabled]="addPasswordForm.form.invalid - resourcepoolmanager + create doesnt have this?
-
-* Check UseFixedValue usage
