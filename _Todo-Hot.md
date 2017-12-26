@@ -25,12 +25,7 @@ LIVE
 
 +++
 
-* forbenefit, forprofit organizations in all-in-one
-
-* How to easily add the user to admin role and remove - insert into userrole doesn't work - usermanager.addtorole doesn't work?
-
-* Don't allow - RatingEnabled + Data type change!  
-  * Check these: dataTypeChanged$ indexEnabledChanged$
+* Don't allow field RatingEnabled + DataType change!  
 
 +++
 
@@ -68,8 +63,6 @@ COMPUTED FIELDS
 * web worker with admin token + signalr
 * scan method: Order by modified on + iterate until date is smaller than last scan date
 
-* admin+sample - live db haspassword update - why?
-
 +++
 
 * Account controller RowVersion field check
@@ -100,17 +93,11 @@ select SingleUseToken, * from [user] order by CreatedOn desc
 
 breezejs - 404 return status 0? - also error object?`
 
-user resource pool rate -> resource pool total -> resource pool others'? and others
-
-create sample cmrps through front-end?
-
 breezejs is using overwrites changes - try to introduce something like "merge unchanged properties"!
 
 exceptions - parse sourcemap doesn't work again? update: probably it works.. test it on live!
 
 two resourcepoolcontroller?
-
-swagger - THIS IS GOOD AND EASY TO INSTALL BUT DOESNT COVER WITH ODATA V3?
 
 resourcepoolapicontroller - resourcepoolmanager dispose?
 
@@ -126,8 +113,6 @@ COMMUNITY
 ---
 
 * secured user (dto?) - instead of resetvalues() method!
-
-* ng build outDir structure - with npm build -> gulp "build" -> ng build + move + edit
 
 * Microsoft login is gone for know, follow this issue:
 https://github.com/aspnet/AspNetKatana/issues/48
