@@ -134,9 +134,3 @@ https://github.com/aspnet/AspNetKatana/issues/48
 
 And this can be updated:
 https://stackoverflow.com/questions/22229593/get-e-mail-of-user-authenticated-with-microsoft-account-in-asp-net-identity
-
----
-
-* contributors page - mission2 - Reviewed on + sync.
-let them create a new cmrp, through client, webapi, sql-server?
-
