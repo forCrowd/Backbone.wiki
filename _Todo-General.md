@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* Improve continues integration - Appveyor || Travis CI || JetBrains || https://dependencyci.com/?
-
 * AngularClient - Smart component loader? Reads params from activatedRouteParams, and passes them as "inputs" to related component
 
 * BL / DAL
