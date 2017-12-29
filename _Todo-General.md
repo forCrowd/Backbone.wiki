@@ -28,6 +28,7 @@ LIVE
 
 ***
 
+* WebApi - Log all responses with status != OK?
 * Input validations with breeze?
 * Don't allow field RatingEnabled + DataType change!  
 * Account controller RowVersion field check
