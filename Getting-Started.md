@@ -6,29 +6,28 @@ In order to run this project on a **Windows** operating system, follow these ste
 
 * 3/8) Install [Github Desktop](https://desktop.github.com/)
 
-* 4/8) Fork our project on [Github](https://github.com/forCrowd/WealthEconomy)
+* 4/8) Fork our project on [Github](https://github.com/forCrowd/Backbone)
 
 * 5/8) Clone the project to your computer.
   * Open **Github Desktop**.
   * Select **Clone a Repository** option.
-  * Type **[your-github-username]/WealthEconomy** in the "URL or username/repository" field.
+  * Type **[your-github-username]/Backbone** in the "URL or username/repository" field.
   * Click **Clone**.
 
 * 6/8) Open the solution with **Visual Studio**.
   * Open the folder that you cloned the project.
-  * Double click on **WealthEconomy.sln** file.
-  * Follow the prompt to install **node** packages.
-  * Wait for the packages to install (You may need to close **Visual Studio** for the packages to install). When it is finished, you will see **Installing packages complete** message in status bar.
+  * Open the solution in Visual Studio by double clicking on **Backbone.sln** file.
 
-* 7/8) Start **WebApi** server application in Visual Studio.
-  * Click **Play** button in Visual Studio.
-  * During **build** operation, Visual Studio will start downloading **Nuget** packages. Wait for this operation to be completed.
-  * When it is finished, the server application will start running and it will open the default page in your browser in the following url:  
+* 7/8) Start **WebApi** application in Visual Studio.
+  * Click **Play** button in the menu bar.
+  * During **build** operation, Visual Studio will start downloading **Nuget** packages. This part may take up to couple of minutes.
+  * After the packages will be restored, the server will start running and it will open the default page in your browser in the following url:  
 [http://localhost:15001/](http://localhost:15001/)
  
-* 8/8) Start the **AngularClient** application by using `npm start` command in your command console.
+* 8/8) Start **AngularClient** application by using Angular CLI.
   * Open **AngularClient** folder in your command console.
-  * Execute **npm start** command, which will start running the client application (If you receive errors, you may need to first run **npm install** and then retry **npm start**).
+  * Execute **npm install** command, which will start downloading **node** packages. This part may take up to couple of minutes.
+  * Execute **ng serve** command, which will start running the client application.
   * Open the client application in your browser by navigating to the following url:  
 [http://localhost:4200/](http://localhost:4200/)
 
