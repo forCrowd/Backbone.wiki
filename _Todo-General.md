@@ -22,14 +22,6 @@
 
 ***
 
-LIVE  
-* @forcrowd + emails + gitter + etc.
-* exception.backbone@forcrowd.org
-* contact.backbone@forcrowd.org
-* social logins - facebook, google
-
-***
-
 * WebApi - Log all responses with status != OK?
 * Input validations with breeze?
 * Don't allow field RatingEnabled + DataType change!  
