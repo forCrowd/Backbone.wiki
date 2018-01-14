@@ -14,12 +14,12 @@ In order to run this project on a **Windows** operating system, follow these ste
   * Type **[your-github-username]/Backbone** in the "URL or username/repository" field.
   * Click **Clone**.
 
-* 6/8) Open the solution with **Visual Studio**.
-  * Open the folder that you cloned the project.
+* 6/8) Open the solution by using **Visual Studio**.
+  * In **Github Desktop**, click **Repository - Show in Explorer** menu item.
   * Open the solution in Visual Studio by double clicking on **Backbone.sln** file.
 
 * 7/8) Start **WebApi** application in Visual Studio.
-  * Click **Play** button in the menu bar.
+  * Click to green **Play** button in the menu bar.
   * During **build** operation, Visual Studio will start downloading **Nuget** packages. This part may take up to couple of minutes.
   * After the packages will be restored, the server will start running and it will open the default page in your browser in the following url:  
 [http://localhost:15001/](http://localhost:15001/)
