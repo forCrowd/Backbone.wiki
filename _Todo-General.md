@@ -1,6 +1,5 @@
 [[_Internal]]
 
-* renew forcrowd
 * mention admin + sample users in getting started  
 -  
 * angular material cdk: https://material.angular.io/cdk/categories/component-composition
