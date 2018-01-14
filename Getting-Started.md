@@ -24,13 +24,22 @@ In order to run this project on a **Windows** operating system, follow these ste
   * After the packages will be restored, the server will start running and it will open the default page in your browser in the following url:  
 [http://localhost:15001/](http://localhost:15001/)
  
-* 8/8) Start **AngularClient** application by using Angular CLI.
+* 8/8) Prepare and start **AngularClient** application by using "npm".
   * Open **AngularClient** folder in your command console.
   * Execute **npm install** command, which will start downloading **node** packages. This part may take up to couple of minutes.
-  * Execute **ng serve** command, which will start running the client application.
+  * Execute **npm start** command, which will start running the client application.
   * Open the client application in your browser by navigating to the following url:  
 [http://localhost:4200/](http://localhost:4200/)
 
 Voila! Now our application is ready on your computer and you can start playing with it.
+
+## Admin & Sample users
+
+The application comes with two default users that you can use: admin & sample. The passwords are being set to the installation date.
+
+Username: admin | sample
+Password: [yyyymmdd] (e.g. 20180101)
+
+## Having trouble?
 
 In case if you encounter any issues, please feel free to contact us, as we are keen on making our setup hasslefree.
