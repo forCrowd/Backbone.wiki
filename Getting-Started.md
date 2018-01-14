@@ -35,9 +35,9 @@ Voila! Now our application is ready on your computer and you can start playing w
 
 ## Admin & Sample users
 
-The application comes with two default users that you can use: admin & sample. The passwords are being set to the installation date.
+The application comes with two default users that you can use: admin & sample. Their passwords are being set to the installation date.
 
-Username: admin | sample
+Username: admin | sample  
 Password: [yyyymmdd] (e.g. 20180101)
 
 ## Having trouble?
