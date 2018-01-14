@@ -1,6 +1,6 @@
 [[_Internal]]
 
-* mention admin + sample users in getting started  
+* First Mission - Update the article + screenshots
 -  
 * angular material cdk: https://material.angular.io/cdk/categories/component-composition
 * material design https://material.io/guidelines/layout/principles.html
