@@ -1,6 +1,6 @@
 This is an experimental attempt to help you to get familiar with our project and make [your first pull request](https://yourfirstpr.github.io/).
 
-We created a page on our website that lists our [contributors](https://wealth.forcrowd.org/app/contributors).
+We created a page on our website that lists our [contributors](http://backbone.forcrowd.org/app/contributors).
 
 Your mission dear potential contributor, should you choose to accept it, is to fork our project, update this html page by adding your name and some optional details and send it to us as a pull request.
 
