@@ -1,8 +1,7 @@
 [[_Internal]]
 
 * First Mission - Update the article + screenshots
--  
-* angular material cdk: https://material.angular.io/cdk/categories/component-composition
+
 * material design https://material.io/guidelines/layout/principles.html
 * animations example http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 * material design example https://codepen.io/kyleledbetter/pen/gbQOaV
