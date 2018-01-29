@@ -1,13 +1,9 @@
 [[_Internal]]
 
-* First Mission - Update the article + screenshots
-
-
 * move wealth + globalgoalsfund backend to backbone
 * add new clients: history (timeline) forcrowd + answers forcrowd
 * backbone client exception handler / client name!
-
-
+***
 * material design https://material.io/guidelines/layout/principles.html
 * animations example http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 * material design example https://codepen.io/kyleledbetter/pen/gbQOaV
