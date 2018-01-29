@@ -21,13 +21,13 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 1/6) Open and see **Contributors** page in your browser before you edit.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 1](Images/First-Mission/Step1.png?v=6b)](Images/First-Mission/Step1.png?v=6b)  
+[![Step 1](Images/First-Mission/Step1.png?v=1)](Images/First-Mission/Step1.png?v=1)  
 
 * 2/6) In **Visual Studio** open and update **contributors.component.html** file.
   * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
   * Type **contributors.component.html** into the box and open the file.
-  * Copy sample **tr** block.
-  * Paste it after **tbody** element in the table.
+  * Copy sample **div** block.
+  * Paste it after **<div class="mat-header-row" role="row">...</div>** block below.
   * Edit this new row with your own details (\*):  
     * **Your name & nickname**  
     * **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
@@ -39,12 +39,12 @@ Here are the steps for your first pull request (click on the images to enlarge t
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/First-Mission/Step2.png?v=6)](Images/First-Mission/Step2.png?v=6)
+[![Step 2](Images/First-Mission/Step2.png?v=1)](Images/First-Mission/Step2.png?v=1)
 
 * 3/6) Your browser is going to be refreshed automatically, check the page again to see your changes.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
 
-[![Step 3](Images/First-Mission/Step3.png?v=6b)](Images/First-Mission/Step3.png?v=6b)
+[![Step 3](Images/First-Mission/Step3.png?v=1)](Images/First-Mission/Step3.png?v=1)
 
 * 4/6) Open and update **CHANGELOG.md** file.
  * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
@@ -52,7 +52,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
  * Determine **new version number**:  
    . See **last version number** in the file.  
    . **Increase the last number by one**.  
-For example: **0.65.1** becomes **0.65.2**.
+For example: **0.1.5** becomes **0.1.6**.
  * Add your changes in the following format:  
 
 ```
@@ -63,7 +63,7 @@ For example: **0.65.1** becomes **0.65.2**.
 
 ```
 
-[![Step 4](Images/First-Mission/Step4.png?v=6)](Images/First-Mission/Step4.png?v=6)
+[![Step 4](Images/First-Mission/Step4.png?v=1)](Images/First-Mission/Step4.png?v=1)
 
 * 5/6) In **Github Desktop**, **Commit** your changes and **Sync**.
  * Go to **Changes** tab.
@@ -71,13 +71,13 @@ For example: **0.65.1** becomes **0.65.2**.
  * Click **Commit to Master**.
  * Click **Sync**.
 
-[![Step 5](Images/First-Mission/Step5.png?v=7c)](Images/First-Mission/Step5.png?v=7c)
+[![Step 5](Images/First-Mission/Step5.png?v=1)](Images/First-Mission/Step5.png?v=1)
 
 * 6/6) Send your **Pull Request**
  * From top menu, click **Branch** - **Create pull request**, this will open **Open a pull request** page in your browser.
  * Click **Create pull request**, keep the commit message and click to **Create pull request** again.
 
-[![Step 6](Images/First-Mission/Step6.png?v=7)](Images/First-Mission/Step6.png?v=7)
+[![Step 6](Images/First-Mission/Step6.png?v=1)](Images/First-Mission/Step6.png?v=1)
 
 Hooray, you sent your first pull request!
 
