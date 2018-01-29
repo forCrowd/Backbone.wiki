@@ -2,8 +2,9 @@
 
 * move wealth + globalgoalsfund backend to backbone
 * add new clients: history (timeline) forcrowd + answers forcrowd
-* backbone client exception handler / client name!
+
 ***
+
 * material design https://material.io/guidelines/layout/principles.html
 * animations example http://slides.yearofmoo.com/ng4-animations-preview/demo/  
 * material design example https://codepen.io/kyleledbetter/pen/gbQOaV
@@ -13,12 +14,14 @@
 
 ***
 
+* backbone client exception handler / client name!
+* ssl for backbone
+* First Mission article to Backbone + Copy "Issue" to Backbone
 * examples? showcase (number,color,approved)?, wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
 * functions
-* asp.net core
 * unit tests - both client + server
 
 ***
