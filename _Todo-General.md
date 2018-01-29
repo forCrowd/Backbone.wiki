@@ -1,6 +1,5 @@
 [[_Internal]]
 
-* move wealth + globalgoalsfund backend to backbone
 * add new clients: history (timeline) forcrowd + answers forcrowd
 
 ***
