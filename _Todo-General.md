@@ -1,6 +1,6 @@
 [[_Internal]]
 
-* First Mission - Update the article + screenshots
+* First Mission - Update the article + screenshots + issues
 
 * backbone client exception handler / client name!
 
@@ -16,8 +16,7 @@
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
-* functions
-* asp.net core
+* functions (cell a = cell b * cell c)
 * unit tests - both client + server
 
 ***

@@ -27,7 +27,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
   * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
   * Type **contributors.component.html** into the box and open the file.
   * Copy sample **div** block.
-  * Paste it after **<div class="mat-header-row" role="row">...</div>** block below.
+  * Paste it after **[div class="mat-header-row" role="row"]...[/div]** block below.
   * Edit this new row with your own details (\*):  
     * **Your name & nickname**  
     * **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
