@@ -2,11 +2,7 @@
 
 * First Mission - Update the article + screenshots
 
-
-* move wealth + globalgoalsfund backend to backbone
-* add new clients: history (timeline) forcrowd + answers forcrowd
 * backbone client exception handler / client name!
-
 
 * material design https://material.io/guidelines/layout/principles.html
 * animations example http://slides.yearofmoo.com/ng4-animations-preview/demo/  
@@ -17,7 +13,6 @@
 
 ***
 
-* examples? showcase (number,color,approved)?, wealth (initialvalue?) + history + timesheet + Bestof forcrowd / top30coins
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
@@ -29,7 +24,6 @@
 
 * WebApi - Log all responses with status != OK?
 * Input validations with breeze?
-* Don't allow field RatingEnabled + DataType change!  
 * Account controller RowVersion field check
 * Merge Register & GetToken flows? And remove SingleUseToken?
 * Create DTOs for WebApi, for fine-grained control?
