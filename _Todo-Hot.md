@@ -18,6 +18,8 @@ http://opensourcedesign.net/jobs/
 
 letsencrypt tweet!
 
+https://help.github.com/articles/caching-your-github-password-in-git/
+
 +++
 
 history/timeline/publicy.forcrowd.org/coni2k/ted - articles - library - movies - exercises - destinations -> these are element? so we can a key on element? key on every level, item, field, cell?
