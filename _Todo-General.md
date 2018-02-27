@@ -4,11 +4,8 @@
 
 * backbone client exception handler / client name!
 
-* animations example http://slides.yearofmoo.com/ng4-animations-preview/demo/  
-* material design example https://codepen.io/kyleledbetter/pen/gbQOaV
 * Github community https://github.com/forCrowd/Backbone/community
 * ? https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
-* Changelog http://keepachangelog.com/en/1.0.0/
 
 * Material
 https://material.io/guidelines/components/

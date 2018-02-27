@@ -1,7 +1,7 @@
 [[_Internal]]
 
-open source design
-articles? angular material
+						open source design
+missions?
 new app?
 asp.net
 
