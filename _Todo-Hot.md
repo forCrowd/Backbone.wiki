@@ -1,6 +1,13 @@
 [[_Internal]]
 
-						open source design
+wealth sync.
+package updates!
+remove search, create new, social logins
+changes: https://github.com/forCrowd/Backbone/issues/11
+try to sync rest
+move calculations + unit tests to wealth!
+
+open source design
 missions?
 new app?
 asp.net
