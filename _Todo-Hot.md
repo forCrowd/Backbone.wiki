@@ -1,14 +1,30 @@
 [[_Internal]]
 
-wealth sync.
-changes: https://github.com/forCrowd/Backbone/issues/11
-try to sync rest
-move calculations + unit tests to wealth!
+EXPAND("USER", "USERELEMENTCELLSET") ????!@?#!?@#?!@?#!?@#
+
+data migrator - dependency order? - move into backbone!
+
+clean backbone?
+
+forCrowd update!
+
+wealth readme setup update!
+
++++
+
+backbone - app-error-handler.service.ts -> any?
+confirmEmail(confirmEmailBindingModel: any): Observable<boolean> {
+
+app_data ?
+
++++
 
 open source design
 missions?
 new app?
 asp.net
+
+sql encrypt?
 
 +++
 
