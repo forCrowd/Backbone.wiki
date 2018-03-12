@@ -1,14 +1,6 @@
 [[_Internal]]
 
-test
-
-EXPAND("USER", "USERELEMENTCELLSET") ????!@?#!?@#?!@?#!?@#
-
-data migrator - dependency order? - move into backbone!
-
-clean backbone?
-
-forCrowd update!
+backbone issues! + examples?
 
 wealth readme setup update!
 
@@ -24,7 +16,7 @@ app_data ?
 open source design
 missions?
 new app?
-asp.net
+asp.net core
 
 sql encrypt?
 
