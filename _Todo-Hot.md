@@ -1,8 +1,6 @@
 [[_Internal]]
 
-backbone issues! + examples?
-
-wealth readme setup update!
+backbone example project?
 
 +++
 
@@ -44,7 +42,9 @@ answers.forcrowd.org
 projects/ideas.forcrowd.org
 bucketlist.forcrowd.org
 debate.forcrowd.org
+matchmaking.forcrowd.org
+share calculator -> total input + total output -> you have %share in this organization
 
-showcase (number,color,approved)?
+showcase (number, color, approved)?
 
 Bestof forcrowd / top30coins

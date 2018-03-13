@@ -1,7 +1,5 @@
 [[_Internal]]
 
-* First Mission - Update the article + screenshots + issues
-
 * backbone client exception handler / client name!
 
 * Github community https://github.com/forCrowd/Backbone/community
