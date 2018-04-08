@@ -1,6 +1,18 @@
 [[_Internal]]
 
-backbone example project?
+. if there is an existing 'todo app', use that one
+
+. add getting started link to home page?
+
+. new mission?
+
+. insert + delete?
+
++++
+
+server side - decimalvaluetotal + count + elementfieldratingtotal + count
+
+REMOVE TEST ... PROJECT + USER
 
 +++
 
@@ -36,13 +48,13 @@ letsencrypt tweet!
 history/timeline/publicy.forcrowd.org/coni2k/ted - articles - library - movies - exercises - destinations -> these are element? so we can a key on element? key on every level, item, field, cell?
 
 timesheet? bookkeeping?
-
 democracy.forcrowd.org
 answers.forcrowd.org
 projects/ideas.forcrowd.org
 bucketlist.forcrowd.org
 debate.forcrowd.org
 matchmaking.forcrowd.org
+
 share calculator -> total input + total output -> you have %share in this organization
 
 showcase (number, color, approved)?
