@@ -1,14 +1,14 @@
 [[_Internal]]
 
-. if there is an existing 'todo app', use that one
+. font + material library cdn?
 
-. add getting started link to home page?
+. Versions + target?
 
 . new mission?
 
-. insert + delete?
-
 +++
+
+this.authService.getUser - check usage!
 
 server side - decimalvaluetotal + count + elementfieldratingtotal + count
 
