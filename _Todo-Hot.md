@@ -1,32 +1,24 @@
 [[_Internal]]
 
-. font + material library cdn?
-
-. new mission?
-
-. OPEN SOURCE DESIGN + AGBS?
-
-+++
+backbone - app-error-handler.service.ts -> any?
 
 this.authService.getUser - check usage!
 
 server side - decimalvaluetotal + count + elementfieldratingtotal + count
 
-REMOVE TEST ... PROJECT + USER
-
-+++
-
-backbone - app-error-handler.service.ts -> any?
 confirmEmail(confirmEmailBindingModel: any): Observable<boolean> {
 
-app_data ?
++++
+
+* new missions?
+* timeline + wealth examples?
+* open source design + agbs?
+* performance (font + material cdn)
+* asp.net core + signalr
 
 +++
 
-open source design
-missions?
-new app?
-asp.net core
+app_data ?
 
 sql encrypt?
 
@@ -41,10 +33,6 @@ http://opensourcedesign.net/jobs/
 
 +++
 
-letsencrypt tweet!
-
-+++
-
 history/timeline/publicy.forcrowd.org/coni2k/ted - articles - library - movies - exercises - destinations -> these are element? so we can a key on element? key on every level, item, field, cell?
 
 timesheet? bookkeeping?
@@ -56,7 +44,5 @@ debate.forcrowd.org
 matchmaking.forcrowd.org
 
 share calculator -> total input + total output -> you have %share in this organization
-
-showcase (number, color, approved)?
 
 Bestof forcrowd / top30coins
