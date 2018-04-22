@@ -1,8 +1,10 @@
 In order to run this project on a **Windows** operating system, follow these steps:
 
-* 1/8) Install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/)
+* 1/8) Install [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/)  
+Latest tested version: 15.6.6
 
-* 2/8) Install [node.js (Windows Installer)](https://nodejs.org/en/download/)
+* 2/8) Install [node.js & npm (Windows Installer)](https://nodejs.org/en/download/)  
+Latest tested version: 9.8.0 & 5.7.1
 
 * 3/8) Install [Github Desktop](https://desktop.github.com/)
 

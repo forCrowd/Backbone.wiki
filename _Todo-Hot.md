@@ -2,9 +2,9 @@
 
 . font + material library cdn?
 
-. Versions + target?
-
 . new mission?
+
+. OPEN SOURCE DESIGN + AGBS?
 
 +++
 
