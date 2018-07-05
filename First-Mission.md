@@ -39,7 +39,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/First-Mission/Step2.png?v=1)](Images/First-Mission/Step2.png?v=1)
+[![Step 2](Images/First-Mission/Step2.png?v=2)](Images/First-Mission/Step2.png?v=2)
 
 * 3/6) Your browser is going to be refreshed automatically, check the page again to see your changes.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
