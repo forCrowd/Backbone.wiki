@@ -2,15 +2,27 @@
 
 * backbone client exception handler / client name!
 
-* Github community https://github.com/forCrowd/Backbone/community
-* ? https://opensource.guide/starting-a-project/#launching-your-own-open-source-project
+* performance? cdn?
 
-* Material
-https://material.io/guidelines/components/
-https://material.io/guidelines/patterns
+* backbone - app-error-handler.service.ts -> any?
+
+* this.authService.getUser - check usage!
+
+* server side - decimalvaluetotal + count + elementfieldratingtotal + count
+
+* confirmEmail(confirmEmailBindingModel: any): Observable<boolean> {
 
 ***
 
+BreezeJS Improvement
+
+* 404 case?
+* Error is not an object?
+* Libraries folder changes?
+
+***
+
+* asp.net core + signalr
 * how to - 4 missions: html, ui (new project), api (update), db (delete)
 * freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
@@ -19,6 +31,8 @@ https://material.io/guidelines/patterns
 
 ***
 
+* App_data folder?
+* Sql encrypt?
 * WebApi - Log all responses with status != OK?
 * Input validations with breeze?
 * Account controller RowVersion field check
@@ -28,14 +42,6 @@ https://material.io/guidelines/patterns
 * Implement soft delete
 * Entity Framework - Disable proxy classes, performance improvement?
 * Study and use IDisposable
-
-***
-
-BreezeJS Improvement
-
-* 404 case?
-* Error is not an object?
-* Libraries folder changes?
 
 ***
 
