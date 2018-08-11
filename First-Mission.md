@@ -26,8 +26,8 @@ Here are the steps for your first pull request (click on the images to enlarge t
 * 2/6) In **Visual Studio** open and update **contributors.component.html** file.
   * Open **Edit** - **Navigate To...** (Shortcut: Ctrl + ,) from the menu.
   * Type **contributors.component.html** into the box and open the file.
-  * Copy sample **div** block.
-  * Paste it after **[div class="mat-header-row" role="row"]...[/div]** block below.
+  * Copy sample **tr** block.
+  * Paste it after **[tr class="mat-header-row" role="row"]...[/tr]** block below.
   * Edit this new row with your own details (\*):  
     * **Your name & nickname**  
     * **Expertise (Optional)**: What would be your main role in case you would like to contribute to an open source project? Coder, designer, tester, documentation, support, social media, other?  
@@ -39,7 +39,7 @@ Here are the steps for your first pull request (click on the images to enlarge t
  
 \* About these optional questions, we wanted to ask them to make this interaction little bit more rich and it's part of the experiment. Please feel free to answer or ignore them.  
  
-[![Step 2](Images/First-Mission/Step2.png?v=1)](Images/First-Mission/Step2.png?v=1)
+[![Step 2](Images/First-Mission/Step2.png?v=2)](Images/First-Mission/Step2.png?v=2)
 
 * 3/6) Your browser is going to be refreshed automatically, check the page again to see your changes.  
 [http://localhost:4200/app/contributors](http://localhost:4200/app/contributors)
