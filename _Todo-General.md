@@ -1,5 +1,7 @@
 [[_Internal]]
 
+* https://observatory.mozilla.org/analyze/backbone.forcrowd.org
+
 * backbone client exception handler / client name!
 
 * Github community https://github.com/forCrowd/Backbone/community
@@ -11,13 +13,18 @@ https://material.io/guidelines/patterns
 
 ***
 
-* how to - 4 missions: html, ui (new project), api (update), db (delete)
-* freelancer! (backlog - reqirements - user stories)
 * entity level attributes!
 * functions (cell a = cell b * cell c)
 * unit tests - both client + server
 
 ***
+
+* app_data folder?
+* sql connection encrypted?
+* server side - decimalvaluetotal + count + elementfieldratingtotal + count
+* backbone - app-error-handler.service.ts -> any?
+* this.authService.getUser - check usage!
+* confirmEmail(confirmEmailBindingModel: any): Observable<boolean> {
 
 * WebApi - Log all responses with status != OK?
 * Input validations with breeze?
