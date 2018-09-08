@@ -1,6 +1,6 @@
 [[_Internal]]
 
-* Remove project - list disappears
+* Source map generation?
 
 * Performance? (font + material cdn) - Metadata - 17sn?
 
@@ -10,21 +10,9 @@
 
 * backbone client exception handler / client name!
 
-* backbone - app-error-handler.service.ts -> any?
-
 * this.authService.getUser - check usage!
 
 * server side - decimalvaluetotal + count + elementfieldratingtotal + count
-
-* confirmEmail(confirmEmailBindingModel: any): Observable<boolean> {
-
-***
-
-BreezeJS Improvement
-
-* 404 case?
-* Error is not an object?
-* Libraries folder changes?
 
 ***
 
