@@ -1,6 +1,6 @@
 [[_Internal]]
 
-* Source map generation?
+* Source map generation? create a simple app and try it again?
 
 * Performance? (font + material cdn) - Metadata - 17sn?
 
