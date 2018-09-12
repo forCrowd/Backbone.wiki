@@ -4,7 +4,7 @@ In order to run this project on a **Windows** operating system, follow these ste
 Latest tested version: 15.7.4
 
 * 2/8) Install [node.js & npm (Windows Installer)](https://nodejs.org/en/download/)  
-Latest tested version: 10.5.0 & 6.1.0
+Latest tested version: 10.5.0 & 6.4.1
 
 * 3/8) Install [Github Desktop](https://desktop.github.com/)
 
