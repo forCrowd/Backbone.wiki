@@ -1,23 +1,26 @@
 [[_Internal]]
 
-* continue with
+forCrowd has WealthEconomy project, can be removed!
 
-    /*
-     * Content settings: Project IDs that are used in the content
-     */
-    content: {
-        prologue_MainElementId: -1,
-        priority_MainElementId: -1,
-        knowledge_MainElementId: -1,
-        knowledgeLicenses_MainElementId: -1,
-        allInOne_MainElementId: -1,
+1127	2303	Billion Dollar Question
+1128	2303	Priority Index Sample
+1129	2303	Knowledge Index Sample
+1130	2303	Knowledge Index - Software Licenses
+1131	2303	All in One
 
-        // Not in use
-        totalCostExisting_MainElementId: -1,
-        totalCostNew_MainElementId: -1,
-        introduction_MainElementId: -1,
-        basicsExisting_MainElementId: -1,
-        basicsNew_MainElementId: -1,
-    }
-	
-and on production, create new wealth user + project and move the old stuff to there!
++++
+
+        projectId: 8,
+        prologue_MainElementId: 11,
+        priority_MainElementId: 13,
+        knowledge_MainElementId: 15,
+        knowledgeLicenses_MainElementId: 16,
+        allInOne_MainElementId: 21,
+
+        prologueProjectId: 1,
+        priorityProjectId: 2,
+        knowledgeProjectId: 3,
+        knowledgeLicensesProjectId: 4,
+        allInOneProjectId: 5    }
+
+		
