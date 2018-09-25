@@ -1,5 +1,4 @@
-* [[_Todo Hot]]
-* [[_Todo General]]
+* [[_Todo]]
 * [[_Git Commands]]
 * [[_Social Notes]]
 * [[_Links]]
