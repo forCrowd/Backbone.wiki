@@ -2,11 +2,6 @@
 
 . DecimalValueTotal, Count - When and how to update these two? Also RatingCount, FieldRatingTotal, Count?
 
-* RunIISExpress.ps1 update
-& 'C:\Program Files\IIS Express\iisexpress.exe' /config:'..\..\..\.vs\config\applicationhost.config' /site:WebApi /systray:true
-
-* Source map generation? create a simple app and try it again?
-
 * Performance? (font + material cdn) - Metadata - 17sn?
 
 * ASP.NET Core + SignalR
